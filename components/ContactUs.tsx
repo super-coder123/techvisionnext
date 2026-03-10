@@ -66,7 +66,7 @@ const ContactUs = () => {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Email Us</h4>
-                    <p className="text-slate-500 text-sm">support@techvisionnext.com</p>
+                    <p className="text-slate-500 text-sm">support@visionpay.in</p>
                   </div>
                 </div>
 
@@ -77,7 +77,9 @@ const ContactUs = () => {
                   <div>
                     <h4 className="font-bold text-slate-900">Our Office</h4>
                     <p className="text-slate-500 text-sm leading-relaxed">
-                      Rambagh Road Buddha Colony Musahri, Muzaffarpur,<br/> Bihar, India - 842001
+                      {/* Rambagh Road Buddha Colony Musahri, */}
+                       Muzaffarpur,
+                      <br/> Bihar, India - 842001
                     </p>
                   </div>
                 </div>

@@ -123,13 +123,13 @@ const TermsAndConditions = () => {
             <h2 className="text-xl font-bold text-slate-900 border-b pb-2 mb-4">11. CANCELLATION AND REFUND POLICY</h2>
             <p>We strive to ensure that the services you avail through our website are to your full satisfaction, and are the best in the Industry at extremely reasonable and affordable rates.</p>
             <p className="mt-4">However, there may arise situations when you desire a refund. Firstly, when you pay for the services but later on decide that you do not wish to avail them. Secondly, when there is a delay in the services offered from our side, beyond the time frame we have intimated to you, due to human error i.e., factors for which we are solely responsible not including the delay caused by government approvals. Thirdly, although we highly doubt it, you might find our services unsatisfactory.</p>
-            <p className="mt-4 font-semibold italic text-slate-900">In all three situations, kindly send in an e-mail to on the Ticket that has been created in your name, marking a copy to support@techvisionnext.com. We would like to clarify that only refunds of the professional fees component of the charges paid by you shall be considered for a refund.</p>
+            <p className="mt-4 font-semibold italic text-slate-900">In all three situations, kindly send in an e-mail to on the Ticket that has been created in your name, marking a copy to support@visionpay.in. We would like to clarify that only refunds of the professional fees component of the charges paid by you shall be considered for a refund.</p>
             <p className="mt-4">Also, the fees which we have paid on your behalf to other professionals or contractors, DSC fees and other government fees, and proportionate other charges, will not able for refund in any case.</p>
             <p className="mt-4">We are not responsible for either rejection or resubmission in case of special entities like Nidhi, Section 8 or Micro Finance, If Any rejection or resubmission comes, <strong>techvisionnext.com</strong> is not in a position to refund your money back.</p>
             <p className="mt-4 italic">Upon receiving your mail, the Senior Management at <strong>techvisionnext.com</strong> shall decide on whether your request for a refund should be processed, contingent on the reasons for such a request. Please note that we reserve the right to take the final and binding decision with regard to requests for refund.</p>
             <p className="mt-4 underline">Most importantly, we wish to clarify that in cases outside our control, including but not limited to national holidays, department holidays, delays on the part of the Government of India, the respective State Governments, Our affiliates or elsewhere, acts of war, acts of God, earthquake, riot, sabotage, labour shortage or dispute, internet interruption, power disruption, lack of phone network connectivity, technical failures, breakage of sea cable, hacking, piracy, we shall not liable for any delays.</p>
             <p className="mt-4">If we confirm your request for refund, subject to the terms and conditions mentioned herein or elsewhere, we will send you an e-mail seeking the details required to refund the amount which may include your Bank Account details such as the account number and the IFSC code of the branch in question. Kindly note that it will take us a minimum of about 48-72 working hours from the receipt of all such information to process the refund and initiate the transfer. We reiterate once again that only the professional fees paid for our services shall be refunded, subject to the discretion of the Senior Management at <strong>techvisionnext.com</strong>.</p>
-            <p className="mt-4">We assure you that we are continuously working to improve our services and are we are welcome to any suggestions from your end. For any other queries please contact out customer service desk at <strong>support@techvisionnext.com</strong>.</p>
+            <p className="mt-4">We assure you that we are continuously working to improve our services and are we are welcome to any suggestions from your end. For any other queries please contact out customer service desk at <strong>support@visionpay.in</strong>.</p>
             <p className="mt-4 font-bold text-blue-600">We appreciate your interest and support and we welcome you to our community!</p>
           </section>
 
@@ -148,15 +148,15 @@ const TermsAndConditions = () => {
               <Mail className="text-blue-600" size={20} /> 14. CONTACT INFORMATION
             </h2>
             <p className="text-slate-700">
-              If you have any questions or comments about these our Terms of Service as outlined above, you can contact at <strong>info@techvisionnext.com</strong>.
+              If you have any questions or comments about these our Terms of Service as outlined above, you can contact at <strong>support@visionpay.in</strong>.
             </p>
             <address className="mt-6 not-italic text-sm text-slate-600 space-y-1">
               <div className="flex items-center gap-2">
                 <MapPin size={14} className="text-slate-400" />
                 <strong>TechVision Technologies Private Limited</strong>
               </div>
-              <p className="pl-6">1116 11th floor Astralis Sector 94</p>
-              <p className="pl-6">Noida - 201301</p>
+              <p className="pl-6">Muzaffarpur, Bihar, India</p>
+              <p className="pl-6">Pin: 842001</p>
             </address>
           </section>
 

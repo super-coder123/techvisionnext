@@ -51,7 +51,7 @@ export default function TestimonialSection() {
 
   return (
     <section 
-      className="relative py-32 bg-fixed bg-cover bg-center bg-no-repeat"
+      className="relative py-10 bg-fixed bg-cover bg-center bg-no-repeat"
       style={{ 
         // Using a professional business/tech background from Unsplash
         backgroundImage: `url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2000')` 
@@ -62,7 +62,7 @@ export default function TestimonialSection() {
 
       <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
 
-        <h2 className="text-4xl md:text-5xl font-extrabold mb-16 text-white drop-shadow-md">
+        <h2 className="text-4xl md:text-5xl font-extrabold mb-10 text-white drop-shadow-md">
           What Our Customers Say
         </h2>
 
@@ -101,7 +101,7 @@ export default function TestimonialSection() {
         </div>
 
         {/* Dots Navigation */}
-        <div className="flex justify-center gap-3 mt-10">
+        <div className="flex justify-center gap-3 mt-6">
           {testimonials.map((_, index) => (
             <button
               key={index}

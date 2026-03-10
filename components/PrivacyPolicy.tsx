@@ -39,7 +39,7 @@ export default function PrivacyPolicy() {
                 TechVisionNext takes your privacy seriously, and has implemented this privacy policy (the &quot;Privacy Policy&quot;) and internal policies and practices to keep your personal and financial information secure. The Privacy Policy covers TechVisionNext&apos;s treatment of the Personally Identifiable Information we collect when you use the Online Services. It also describes the choices available to you regarding our use of your personal information and how you can access and update this information.
               </p>
               <p className="mt-4 font-semibold text-slate-800">
-                By using TechVisionNext Online Services, you accept the terms of this Privacy Policy. If you have questions or concerns about the Privacy Policy, please contact Customer Care at legal@techvisionnext.com.
+                By using TechVisionNext Online Services, you accept the terms of this Privacy Policy. If you have questions or concerns about the Privacy Policy, please contact Customer Care at support@visionpay.in.
               </p>
             </div>
 
@@ -99,7 +99,7 @@ export default function PrivacyPolicy() {
             <div className="space-y-8">
               <div>
                 <h2 className="text-xl font-bold text-slate-900">Testimonials and Reviews</h2>
-                <p>We display personal testimonials of satisfied customers received through email surveys. We ask for your specific consent as part of the survey. If you wish to update or delete your testimonial, you can contact us at legal@techvisionnext.com. We also display customer reviews. If you provide a review that we display and wish to update or delete it, you can also contact us at legal@techvisionnext.com.</p>
+                <p>We display personal testimonials of satisfied customers received through email surveys. We ask for your specific consent as part of the survey. If you wish to update or delete your testimonial, you can contact us at support@visionpay.in. We also display customer reviews. If you provide a review that we display and wish to update or delete it, you can also contact us at support@visionpay.in.</p>
               </div>
 
               <div>
@@ -122,7 +122,7 @@ export default function PrivacyPolicy() {
                   <Trash2 className="text-blue-500" size={18} /> Opting Out
                 </h3>
                 <p className="text-sm">
-                  We send promotional emails and newsletters from time to time to users who have registered on the site and to those who have opted in to receive such emails. Generally, you may not opt-out of service-related or transactional communications, which are not promotional. If you do not wish to receive service-related communications, you may terminate your account by contacting Customer Care at legal@techvisionnext.com. However, you can opt-out of promotional communications by following the unsubscribe instructions in any communication or by emailing us.
+                  We send promotional emails and newsletters from time to time to users who have registered on the site and to those who have opted in to receive such emails. Generally, you may not opt-out of service-related or transactional communications, which are not promotional. If you do not wish to receive service-related communications, you may terminate your account by contacting Customer Care at support@visionpay.in. However, you can opt-out of promotional communications by following the unsubscribe instructions in any communication or by emailing us.
                 </p>
               </div>
 
@@ -218,8 +218,8 @@ export default function PrivacyPolicy() {
                 If you have any questions regarding our Privacy Policy, please contact us. IF YOU BELIEVE YOUR PRIVACY HAS BEEN BREACHED THROUGH USE OF OUR WEBSITE, APPLICATIONS, OR OTHER SERVICES, PLEASE CONTACT US IMMEDIATELY:
               </p>
               <div className="mt-4 space-y-1 text-blue-900 font-medium">
-                <p>Email: legal@techvisionnext.com</p>
-                <p>Location: Muzaffarpur, Bihar, India</p>
+                <p>Email: support@visionpay.in</p>
+                <p>Location: Muzaffarpur, Bihar, India, Pin: 842001</p>
               </div>
             </div>
 

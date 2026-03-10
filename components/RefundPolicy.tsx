@@ -40,10 +40,10 @@ const RefundPolicy = () => {
               Notwithstanding containing in the above paragraph, no refund shall be granted in the case of any Software booking, GST registration, GST Migration, GST Return Filing Payments and Income Tax Return Filing payments, in which our executive got to know the RC is cancelled or there is any error coming in the processing of the application due to Assessee mistakes in the past or the data for return filing is not available to us in the proper format given by us.
             </p>
             <p className="mt-4">
-              Also, the payment gateway charges if any, fees which we have paid on your behalf to other professionals or contractors, DSC fees and other government fees, and proportionate other charges, will not able for refund in any case. We are not responsible for either rejection or resubmission in the case of special entities like Private Limited, Public limited, OPC, Nidhi, Section 8 or Micro Finance, If Any rejection or resubmission comes, <strong>techvisionnext.com</strong> is not in a position to refund your money back.
+              Also, the payment gateway charges if any, fees which we have paid on your behalf to other professionals or contractors, DSC fees and other government fees, and proportionate other charges, will not able for refund in any case. We are not responsible for either rejection or resubmission in the case of special entities like Private Limited, Public limited, OPC, Nidhi, Section 8 or Micro Finance, If Any rejection or resubmission comes, <strong>visionpay.in</strong> is not in a position to refund your money back.
             </p>
             <p className="mt-4 font-semibold">
-              To complete your refund, we require a receipt or proof of purchase and a mail to <span className="text-orange-600">support@techvisionnext.com</span> with your order id.
+              To complete your refund, we require a receipt or proof of purchase and a mail to <span className="text-orange-600">support@visionpay.in</span> with your order id.
             </p>
             <p className="mt-4">
               Once your refund request is received and inspected, we will send you an email to notify you that we have received your request. We will also notify you of the approval or rejection of your refund. If you are approved, then your refund will be processed, and a credit will automatically be applied to your credit card or original method of payment, within a certain amount of days.
@@ -68,7 +68,7 @@ const RefundPolicy = () => {
               <MapPin className="text-orange-600 flex-shrink-0" />
               <address className="not-italic">
                 <strong>TechVision Emitting Technologies Private Limited</strong><br />
-                Rambagh Road Buddha Colony Musahri Muzaffarpur Bihar<br />
+                Muzaffarpur Bihar INDIA<br />
                 Muzaffarpur - 842001<br />
               </address>
             </div>
@@ -80,7 +80,7 @@ const RefundPolicy = () => {
               <ArrowRightLeft className="text-orange-600" /> Exchange of Service
             </h2>
             <p>
-              We only exchange service if requested from the original Order ID. The exchange of service will be the sole discretion of the <strong>techvisionnext.com</strong> the management team. If you need to exchange it for some other service, send us an email at <span className="text-orange-600">support@techvisionnext.com</span>.
+              We only exchange service if requested from the original Order ID. The exchange of service will be the sole discretion of the <strong>visionpay.in</strong> the management team. If you need to exchange it for some other service, send us an email at <span className="text-orange-600">support@visionpay.in</span>.
             </p>
           </section>
 
@@ -108,10 +108,10 @@ const RefundPolicy = () => {
               For any queries related to your transaction or order status, please reach out to our support team.
             </p>
             <a 
-              href="mailto:support@techvisionnext.com" 
+              href="mailto:support@visionpay.in" 
               className="inline-flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-500 text-white px-8 py-4 rounded-2xl font-bold transition-all"
             >
-              <Mail size={20} /> support@techvisionnext.com
+              <Mail size={20} /> support@visionpay.in
             </a>
           </div>
 
