@@ -66,6 +66,7 @@ export default function Footer() {
               <li><Link href="/blogs" className="hover:text-white">Blogs</Link></li>
               <li><Link href="/careers" className="hover:text-white">Careers</Link></li>
               <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
+              {/* <li><Link href="/table" className="hover:text-white">Table</Link></li> */}
               <li><Link href="#" className="hover:text-white">Talk to an Expert</Link></li>
             </ul>
           </div>
@@ -127,6 +128,8 @@ export default function Footer() {
             <Link href="/privacy-policy">Privacy Policy</Link>
             <Link href="/terms">Terms</Link>
             <Link href="/careers">Careers</Link>
+            
+
           </div>
 
           <div className="flex gap-2">

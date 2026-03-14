@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { serviceData } from "@/app/services/data"; // Your data file
 
+export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://techvisionnext.com';
 
