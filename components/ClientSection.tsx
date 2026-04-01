@@ -107,6 +107,7 @@ export default function ClientSection() {
               //              shadow-sm hover:shadow-xl transition-all duration-300"
               // >
                 <img
+                  key={`${client.name}-${index}`}
                   src={client.logo}
                   alt={client.name}
                   className="h-16  object-contain grayscale opacity-70
